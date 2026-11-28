@@ -141,3 +141,37 @@ td, th {
 .pre li {
     overflow-wrap: anywhere;
 }
+/* ===== ملء الشاشة مع حواف خفيفة ===== */
+body {
+    display: block;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.card {
+    width: calc(100% - 16px);
+    max-width: none;
+    margin: 8px auto;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    max-height: 240px;
+    object-fit: cover;
+}
+
+@media (min-width: 768px) {
+    .card {
+        width: calc(100% - 32px);
+        margin: 16px auto;
+        padding: 24px;
+    }
+
+    img {
+        max-height: 360px;
+    }
+}
