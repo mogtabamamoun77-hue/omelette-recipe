@@ -66,9 +66,9 @@ tr:nth-child(even) {
 }
 /* ===== الهاتف (الافتراضي) ===== */
 .card {
-    width: calc(100% - 32px);
     margin: 16px;
-    padding: 20px;
+    padding: 10px;
+    width: 100%;
 }
 
 img {
